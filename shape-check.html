@@ -128,6 +128,11 @@ html.theme-fading, html.theme-fading *, html.theme-fading *::before, html.theme-
               fill 3s ease, stroke 3s ease, box-shadow 3s ease, text-decoration-color 3s ease,
               transform 0.3s ease, opacity 0.3s ease !important;
 }
+/* Going dark -> light: slow-start curve so the brightness builds gently (eyes adjust before it gets bright) */
+html.theme-fading.theme-fade-to-light, html.theme-fading.theme-fade-to-light *,
+html.theme-fading.theme-fade-to-light *::before, html.theme-fading.theme-fade-to-light *::after {
+  transition-timing-function: cubic-bezier(0.32, 0, 0.67, 0) !important;
+}
 </style>
 </head>
 
@@ -751,9 +756,10 @@ function syncThemeBtn() {
 function themeFade() {
   try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
   var h = document.documentElement;
+  h.classList.toggle('theme-fade-to-light', h.getAttribute('data-theme') !== 'light');
   h.classList.add('theme-fading');
   clearTimeout(window._themeFadeTimer);
-  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading'); }, 3100);
+  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading', 'theme-fade-to-light'); }, 3100);
 }
 $('themeBtn').addEventListener('click', () => {
   themeFade();

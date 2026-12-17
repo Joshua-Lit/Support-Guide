@@ -423,9 +423,10 @@ function initUnifiedSidebar(currentPage) {
 function themeFade() {
   try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
   var h = document.documentElement;
+  h.classList.toggle('theme-fade-to-light', h.getAttribute('data-theme') !== 'light');
   h.classList.add('theme-fading');
   clearTimeout(window._themeFadeTimer);
-  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading'); }, 3100);
+  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading', 'theme-fade-to-light'); }, 3100);
 }
 function initTheme() {
   const saved = localStorage.getItem('sl-mentor-theme');

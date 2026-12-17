@@ -3038,3 +3038,8 @@ html.theme-fading, html.theme-fading *, html.theme-fading *::before, html.theme-
               fill 3s ease, stroke 3s ease, box-shadow 3s ease, text-decoration-color 3s ease,
               transform 0.3s ease, opacity 0.3s ease !important;
 }
+/* Going dark -> light: slow-start curve so the brightness builds gently (eyes adjust before it gets bright) */
+html.theme-fading.theme-fade-to-light, html.theme-fading.theme-fade-to-light *,
+html.theme-fading.theme-fade-to-light *::before, html.theme-fading.theme-fade-to-light *::after {
+  transition-timing-function: cubic-bezier(0.32, 0, 0.67, 0) !important;
+}
