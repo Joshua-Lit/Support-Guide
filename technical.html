@@ -399,6 +399,7 @@ function updateThemeToggle() {
         <span class="nav-item" onclick="jumpTo(&#39;qa-username-dot&#39;)"><span class="ni-dot"></span>Name shows as firstname.lastname</span>
         <span class="nav-item" onclick="jumpTo(&#39;qa-lookat&#39;)"><span class="ni-dot"></span>Turn off lookat crosshairs</span>
         <span class="nav-item" onclick="jumpTo(&#39;qa-spam-protection&#39;)"><span class="ni-dot"></span>Spam / griefing protection</span>
+        <span class="nav-item" onclick="jumpTo(&#39;qa-group-links&#39;)"><span class="ni-dot"></span>Link removed by group moderators</span>
         <span class="nav-item" onclick="jumpTo(&#39;qa-pay-confirm&#39;)"><span class="ni-dot"></span>Confirm before paying</span>
         <span class="nav-item" onclick="jumpTo(&#39;qa-reflection-probes&#39;)"><span class="ni-dot"></span>PBR reflection probes</span>
         <span class="nav-item" onclick="jumpTo(&#39;qa-rez-water&#39;)"><span class="ni-dot"></span>Can't rez on water</span>
@@ -454,7 +455,7 @@ function updateThemeToggle() {
     <div class="header-title">Technical <span>Q&amp;A</span></div>
     <p class="header-sub">Answers to more technical questions from residents - streaming, scripting, media, and more.</p>
     <div class="stat-row">
-      <div class="stat-chip" onclick="document.getElementById(&#39;qa-video-stream&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" title="Go to Q&amp;As" style="cursor:pointer;"><span class="sc-val">18</span><span class="sc-lbl">Q&amp;As</span></div>
+      <div class="stat-chip" onclick="document.getElementById(&#39;qa-video-stream&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" title="Go to Q&amp;As" style="cursor:pointer;"><span class="sc-val">19</span><span class="sc-lbl">Q&amp;As</span></div>
       <div class="stat-chip" onclick="document.getElementById(&#39;sec-flowcharts&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" title="Go to Flowcharts" style="cursor:pointer;"><span class="sc-val">4</span><span class="sc-lbl">Flowcharts</span></div>
       <div class="stat-chip" onclick="document.getElementById(&#39;qa-head-mouse&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" title="Go to Firestorm Settings" style="cursor:pointer;border-color:rgba(255,100,50,0.4);"><span class="sc-val" style="color:var(--c-fs);">7</span><span class="sc-lbl">Firestorm</span></div>
     </div>
@@ -636,6 +637,26 @@ function updateThemeToggle() {
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="qa-card" id="qa-group-links" data-search="group chat link removed by group moderators url web link phishing phish post links in chat role ability abilities 26.5 group owner officer">
+    <div class="qa-q" onclick="tog(this)">
+      <span class="qa-q-text">Why was my link in group chat replaced with "(Link removed by group moderators)"?</span>
+      <span class="qa-tag">Groups</span>
+      <span class="qa-tog">+</span>
+    </div>
+    <div class="qa-body">
+      <p>Since Viewer 26.5 (late 2026), groups can control who is allowed to post web links in group chat - an anti-phishing measure from Linden Lab.</p>
+      <div class="bullets">
+        <div class="bullet"><span style="min-width:150px;flex-shrink:0;white-space:nowrap;"><strong>What happened:</strong></span><span style="flex:1;min-width:0;">the group has taken the <em>Post links in chat</em> ability away from that resident's role. Links outside the default allowed list (Linden Lab and Second Life addresses) are swapped for "(Link removed by group moderators)".</span></div>
+        <div class="bullet"><span style="min-width:150px;flex-shrink:0;white-space:nowrap;"><strong>Default:</strong></span><span style="flex:1;min-width:0;">every role can post links unless the group changes it, so most groups behave exactly as before.</span></div>
+        <div class="bullet"><span style="min-width:150px;flex-shrink:0;white-space:nowrap;"><strong>Group owners:</strong></span><span style="flex:1;min-width:0;">open the group's Roles, pick a role and untick <em>Post links in chat</em> in its Abilities. This needs the official viewer 26.5 or later for now; other viewers will follow as they update.</span></div>
+      </div>
+      <div class="tip-box">
+        <div class="tip-label">// Mentor Note</div>
+        <p>A vanished link is the group's setting, not a fault or a ban - suggest they ask a group officer, or send it by IM if it's meant for one person. Running a help or mentor group? Restricting links for general members is a cheap way to keep phishing links away from newcomers.</p>
       </div>
     </div>
   </div>
