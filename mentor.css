@@ -3031,3 +3031,10 @@ mark { background:rgba(255,198,84,0.22); color:var(--gold); border-radius:2px; p
   color: var(--text-mid);
 }
 /* .search-chip uses var(--hero-accent) which auto-adapts to light theme via CSS variables */
+
+/* ══ THEME FADE: 3s colour cross-fade while the theme toggles (class added by themeFade()) ══ */
+html.theme-fading, html.theme-fading *, html.theme-fading *::before, html.theme-fading *::after {
+  transition: background-color 3s ease, color 3s ease, border-color 3s ease, outline-color 3s ease,
+              fill 3s ease, stroke 3s ease, box-shadow 3s ease, text-decoration-color 3s ease,
+              transform 0.3s ease, opacity 0.3s ease !important;
+}

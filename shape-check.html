@@ -121,6 +121,13 @@ table.changes td.num { font-family: var(--mono); font-variant-numeric: tabular-n
 .foot { font-size: 0.8rem; color: var(--muted); margin: 0; }
 .working { opacity: 0.55; transition: opacity 0.15s; }
 @media (prefers-reduced-motion: reduce) { .working { transition: none; } }
+
+/* ══ THEME FADE: 3s colour cross-fade while the theme toggles (class added by themeFade()) ══ */
+html.theme-fading, html.theme-fading *, html.theme-fading *::before, html.theme-fading *::after {
+  transition: background-color 3s ease, color 3s ease, border-color 3s ease, outline-color 3s ease,
+              fill 3s ease, stroke 3s ease, box-shadow 3s ease, text-decoration-color 3s ease,
+              transform 0.3s ease, opacity 0.3s ease !important;
+}
 </style>
 </head>
 
@@ -741,7 +748,15 @@ function syncThemeBtn() {
   const light = document.documentElement.getAttribute('data-theme') === 'light';
   $('themeBtn').textContent = light ? 'Dark theme' : 'Light theme';
 }
+function themeFade() {
+  try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
+  var h = document.documentElement;
+  h.classList.add('theme-fading');
+  clearTimeout(window._themeFadeTimer);
+  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading'); }, 3100);
+}
 $('themeBtn').addEventListener('click', () => {
+  themeFade();
   const light = document.documentElement.getAttribute('data-theme') === 'light';
   if (light) document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', 'light');
   try { localStorage.setItem('sl-mentor-theme', light ? 'dark' : 'light'); } catch (e) {}

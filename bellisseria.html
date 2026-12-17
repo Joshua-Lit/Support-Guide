@@ -18,7 +18,15 @@
     } catch (e) {}
   })();
 
+  function themeFade() {
+    try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
+    var h = document.documentElement;
+    h.classList.add('theme-fading');
+    clearTimeout(window._themeFadeTimer);
+    window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading'); }, 3100);
+  }
   function toggleTheme() {
+    themeFade();
     var isLight = document.documentElement.getAttribute('data-theme') === 'light';
     if (isLight) {
       document.documentElement.removeAttribute('data-theme');
@@ -1425,6 +1433,13 @@
     .hero-search-meta { gap: 10px; }
     .hero-search-chips { gap: 12px; }
   }
+
+/* ══ THEME FADE: 3s colour cross-fade while the theme toggles (class added by themeFade()) ══ */
+html.theme-fading, html.theme-fading *, html.theme-fading *::before, html.theme-fading *::after {
+  transition: background-color 3s ease, color 3s ease, border-color 3s ease, outline-color 3s ease,
+              fill 3s ease, stroke 3s ease, box-shadow 3s ease, text-decoration-color 3s ease,
+              transform 0.3s ease, opacity 0.3s ease !important;
+}
 </style>
 </head>
 <body>

@@ -243,7 +243,15 @@ function initTheme() {
   if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
   updateThemeToggle();
 }
+function themeFade() {
+  try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
+  var h = document.documentElement;
+  h.classList.add('theme-fading');
+  clearTimeout(window._themeFadeTimer);
+  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading'); }, 3100);
+}
 function toggleTheme() {
+  themeFade();
   var isLight = document.documentElement.getAttribute('data-theme') === 'light';
   if (isLight) { document.documentElement.removeAttribute('data-theme'); localStorage.setItem('sl-mentor-theme', 'dark'); }
   else { document.documentElement.setAttribute('data-theme', 'light'); localStorage.setItem('sl-mentor-theme', 'light'); }

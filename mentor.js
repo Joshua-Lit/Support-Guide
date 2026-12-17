@@ -420,6 +420,13 @@ function initUnifiedSidebar(currentPage) {
 
 
 // ══ THEME SWITCHER ══
+function themeFade() {
+  try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
+  var h = document.documentElement;
+  h.classList.add('theme-fading');
+  clearTimeout(window._themeFadeTimer);
+  window._themeFadeTimer = setTimeout(function () { h.classList.remove('theme-fading'); }, 3100);
+}
 function initTheme() {
   const saved = localStorage.getItem('sl-mentor-theme');
   if (saved === 'light') {
@@ -429,6 +436,7 @@ function initTheme() {
 }
 
 function toggleTheme() {
+  themeFade();
   const isLight = document.documentElement.getAttribute('data-theme') === 'light';
   if (isLight) {
     document.documentElement.removeAttribute('data-theme');
@@ -459,6 +467,7 @@ function initTheme() {
   updateThemeToggle();
 }
 function toggleTheme() {
+  themeFade();
   const isLight = document.documentElement.getAttribute('data-theme') === 'light';
   if (isLight) {
     document.documentElement.removeAttribute('data-theme');
