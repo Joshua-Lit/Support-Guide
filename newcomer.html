@@ -18,6 +18,13 @@
 .nc-video-link:hover { border-color: var(--purple); transform: translateY(-3px); }
 .vid-grid2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
 @media (max-width:640px) { .vid-grid2 { grid-template-columns:1fr; } }
+.slurl-item { position:relative; display:flex; }
+.slurl-item .slurl-card { flex:1; padding-bottom:30px; }
+.slurl-copy { position:absolute; right:10px; bottom:8px; font-size:10px; font-family:'Roboto Flex',sans-serif; letter-spacing:0.5px; color:var(--text-mid); background:var(--bg3); border:1px solid var(--border2); border-radius:4px; padding:2px 8px; cursor:pointer; transition:color 0.15s,border-color 0.15s; }
+.slurl-copy:hover { color:var(--text-hi); border-color:var(--purple); }
+.slurl-row { display:flex; gap:6px; align-items:stretch; }
+.slurl-row .slurl-copy, .slurl-copy-inline { position:static; align-self:center; }
+.slurl-copy-inline { vertical-align:middle; margin-left:6px; padding:6px 10px; font-size:11px; }
 </style><link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,700&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
@@ -293,6 +300,7 @@
       </div>
     </div>
     <div class="slurl-grid">
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://LearningCenterDT/162/102/153">
         <span class="slurl-card-icon">🏫</span>
         <div>
@@ -301,6 +309,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://LearningCenterDT/162/102/153')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://WelcomeHub/128/128/25">
         <span class="slurl-card-icon">🌟</span>
         <div>
@@ -309,6 +320,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://WelcomeHub/128/128/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://WelcomeHubSandbox/74/79/25">
         <span class="slurl-card-icon">🛠️</span>
         <div>
@@ -317,6 +331,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://WelcomeHubSandbox/74/79/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://Firestorm Social Island/128/128/25">
         <span class="slurl-card-icon">🔥</span>
         <div>
@@ -325,6 +342,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Firestorm%20Social%20Island/128/128/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://Gallii/178/35/33">
         <span class="slurl-card-icon">🛍️</span>
         <div>
@@ -333,6 +353,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Gallii/178/35/33')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://Voice Echo Canyon/128/128/25">
         <span class="slurl-card-icon">🎤</span>
         <div>
@@ -341,6 +364,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Voice%20Echo%20Canyon/128/128/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://Bellisseria Fairgrounds/164/168/23">
         <span class="slurl-card-icon">🎡</span>
         <div>
@@ -349,6 +375,9 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Bellisseria%20Fairgrounds/164/168/23')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
+      <div class="slurl-item">
       <a class="slurl-card" href="secondlife://Concord/53/128/22">
         <span class="slurl-card-icon">🎯</span>
         <div>
@@ -357,6 +386,8 @@
         </div>
         <span class="slurl-card-badge" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
       </a>
+        <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Concord/53/128/22')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+      </div>
     </div>
   </section>
 
@@ -460,9 +491,9 @@
           <div class="res-card-title" data-en="Free Avatar Resources" data-hi="मुफ़्त अवतार संसाधन">Free Avatar Resources</div>
           <div class="res-card-desc" data-en="Genesis Avatar 1 is a free avatar hub with LeLutka mesh heads and skins for everyone, plus complete outfit bundles if your account is under 120 days old - not everything there is free, so check the price before you click. Under 90 days old? Visit Firestorm Social Island for free Milena (female) or Mike (male) mesh heads. Palomma Plaza has free clothing and accessories from top designers - no time limit." data-hi="Genesis Avatar 1 एक मुफ़्त अवतार हब है, जहाँ सभी के लिए मुफ़्त LeLutka मेश हेड और स्किन हैं, और अगर आपका खाता 120 दिन से कम पुराना है तो पूरे आउटफ़िट बंडल भी - वहाँ सब कुछ मुफ़्त नहीं है, इसलिए क्लिक करने से पहले कीमत देख लें। 90 दिन से कम पुराने? मुफ़्त Milena (महिला) या Mike (पुरुष) मेश हेड के लिए Firestorm Social Island जाएं। Palomma Plaza में शीर्ष डिज़ाइनरों के मुफ़्त कपड़े और एक्सेसरीज़ हैं - कोई समय सीमा नहीं।"><strong>Genesis Avatar 1</strong> is a free avatar hub with LeLutka mesh heads and skins for everyone, plus complete outfit bundles if your account is under 120 days old - not everything there is free, so check the price before you click. Under 90 days old? Visit <strong>Firestorm Social Island</strong> for free Milena (female) or Mike (male) mesh heads. <strong>Palomma Plaza</strong> has free clothing and accessories from top designers - no time limit.</div>
           <div style="display:flex;flex-direction:column;gap:8px;margin-top:14px;">
-            <a href="secondlife://Genesis%20Avatar%201/125/78/29" style="display:flex;align-items:center;gap:8px;background:rgba(0,230,118,0.08);border:1px solid rgba(0,230,118,0.25);border-radius:6px;padding:8px 12px;text-decoration:none;color:var(--green);font-size:12.5px;font-weight:500;transition:background 0.15s;" onmouseover="this.style.background='rgba(0,230,118,0.15)'" onmouseout="this.style.background='rgba(0,230,118,0.08)'">📍 Genesis Avatar 1 <span style="margin-left:auto;font-size:11px;opacity:0.7;">↗ Teleport</span></a>
-            <a href="secondlife://Firestorm%20Social%20Island/127/158/33" style="display:flex;align-items:center;gap:8px;background:rgba(0,230,118,0.08);border:1px solid rgba(0,230,118,0.25);border-radius:6px;padding:8px 12px;text-decoration:none;color:var(--green);font-size:12.5px;font-weight:500;transition:background 0.15s;" onmouseover="this.style.background='rgba(0,230,118,0.15)'" onmouseout="this.style.background='rgba(0,230,118,0.08)'">📍 Firestorm Social Island <span style="margin-left:auto;font-size:11px;opacity:0.7;">↗ Teleport</span></a>
-            <a href="secondlife://Gallii/178/35/33" style="display:flex;align-items:center;gap:8px;background:rgba(0,230,118,0.08);border:1px solid rgba(0,230,118,0.25);border-radius:6px;padding:8px 12px;text-decoration:none;color:var(--green);font-size:12.5px;font-weight:500;transition:background 0.15s;" onmouseover="this.style.background='rgba(0,230,118,0.15)'" onmouseout="this.style.background='rgba(0,230,118,0.08)'">📍 Palomma Plaza <span style="margin-left:auto;font-size:11px;opacity:0.7;">↗ Teleport</span></a>
+            <div class="slurl-row"><a href="secondlife://Genesis%20Avatar%201/125/78/29" style="flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:rgba(0,230,118,0.08);border:1px solid rgba(0,230,118,0.25);border-radius:6px;padding:8px 12px;text-decoration:none;color:var(--green);font-size:12.5px;font-weight:500;transition:background 0.15s;" onmouseover="this.style.background='rgba(0,230,118,0.15)'" onmouseout="this.style.background='rgba(0,230,118,0.08)'">📍 Genesis Avatar 1 <span style="margin-left:auto;font-size:11px;opacity:0.7;">↗ Teleport</span></a><button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Genesis%20Avatar%201/125/78/29')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button></div>
+            <div class="slurl-row"><a href="secondlife://Firestorm%20Social%20Island/127/158/33" style="flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:rgba(0,230,118,0.08);border:1px solid rgba(0,230,118,0.25);border-radius:6px;padding:8px 12px;text-decoration:none;color:var(--green);font-size:12.5px;font-weight:500;transition:background 0.15s;" onmouseover="this.style.background='rgba(0,230,118,0.15)'" onmouseout="this.style.background='rgba(0,230,118,0.08)'">📍 Firestorm Social Island <span style="margin-left:auto;font-size:11px;opacity:0.7;">↗ Teleport</span></a><button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Firestorm%20Social%20Island/127/158/33')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button></div>
+            <div class="slurl-row"><a href="secondlife://Gallii/178/35/33" style="flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:rgba(0,230,118,0.08);border:1px solid rgba(0,230,118,0.25);border-radius:6px;padding:8px 12px;text-decoration:none;color:var(--green);font-size:12.5px;font-weight:500;transition:background 0.15s;" onmouseover="this.style.background='rgba(0,230,118,0.15)'" onmouseout="this.style.background='rgba(0,230,118,0.08)'">📍 Palomma Plaza <span style="margin-left:auto;font-size:11px;opacity:0.7;">↗ Teleport</span></a><button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Gallii/178/35/33')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button></div>
           </div>
         </div>
       </div>
@@ -668,6 +699,7 @@
     <div style="margin-bottom:24px;">
       <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-family:'DM Sans',sans-serif;font-weight:600;margin-bottom:10px;" data-en="🧠 Mesh Heads" data-hi="🧠 मेश हेड">🧠 Mesh Heads</div>
       <div class="slurl-grid">
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--blue);" href="secondlife://LeLutka/118/134/24">
           <span class="slurl-card-icon">👤</span>
           <div>
@@ -676,6 +708,8 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--blue);background:var(--blue-d);border-color:rgba(77,159,255,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://LeLutka/118/134/24')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
       </div>
     </div>
 
@@ -683,6 +717,7 @@
     <div style="margin-bottom:24px;">
       <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--purple);font-family:'DM Sans',sans-serif;font-weight:600;margin-bottom:10px;" data-en="🧍 Mesh Bodies" data-hi="🧍 मेश बॉडी">🧍 Mesh Bodies</div>
       <div class="slurl-grid">
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--purple);" href="secondlife://The%20Shops/123/114/25">
           <span class="slurl-card-icon">👗</span>
           <div>
@@ -691,6 +726,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--purple);background:var(--purple-d);border-color:rgba(191,0,255,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://The%20Shops/123/114/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--purple);" href="secondlife://Maitreya%20Isle/128/128/25">
           <span class="slurl-card-icon">👗</span>
           <div>
@@ -699,6 +737,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--purple);background:var(--purple-d);border-color:rgba(191,0,255,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Maitreya%20Isle/128/128/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--purple);" href="secondlife://eBody/192/63/2002">
           <span class="slurl-card-icon">👗</span>
           <div>
@@ -707,6 +748,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--purple);background:var(--purple-d);border-color:rgba(191,0,255,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://eBody/192/63/2002')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--purple);" href="secondlife://Signature%20Body/133/135/541">
           <span class="slurl-card-icon">👗</span>
           <div>
@@ -715,6 +759,8 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--purple);background:var(--purple-d);border-color:rgba(191,0,255,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Signature%20Body/133/135/541')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
       </div>
     </div>
 
@@ -722,6 +768,7 @@
     <div style="margin-bottom:24px;">
       <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--teal);font-family:'DM Sans',sans-serif;font-weight:600;margin-bottom:10px;" data-en="🎨 Skins" data-hi="🎨 स्किन">🎨 Skins</div>
       <div class="slurl-grid">
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--teal);" href="secondlife://Not%20Found%20Mainstore/136/130/379">
           <span class="slurl-card-icon">✨</span>
           <div>
@@ -730,6 +777,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--teal);background:var(--teal-d);border-color:rgba(0,201,200,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Not%20Found%20Mainstore/136/130/379')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--teal);" href="secondlife://VELOUR/88/118/42">
           <span class="slurl-card-icon">✨</span>
           <div>
@@ -738,6 +788,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--teal);background:var(--teal-d);border-color:rgba(0,201,200,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://VELOUR/88/118/42')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--teal);" href="secondlife://DeeTaleZ/128/126/265">
           <span class="slurl-card-icon">✨</span>
           <div>
@@ -746,6 +799,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--teal);background:var(--teal-d);border-color:rgba(0,201,200,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://DeeTaleZ/128/126/265')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--teal);" href="secondlife://Heavens%20Touch/96/191/22">
           <span class="slurl-card-icon">✨</span>
           <div>
@@ -754,6 +810,8 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--teal);background:var(--teal-d);border-color:rgba(0,201,200,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Heavens%20Touch/96/191/22')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
       </div>
     </div>
 
@@ -761,6 +819,7 @@
     <div style="margin-bottom:12px;">
       <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);font-family:'DM Sans',sans-serif;font-weight:600;margin-bottom:10px;" data-en="💇 Hair" data-hi="💇 बाल">💇 Hair</div>
       <div class="slurl-grid">
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--amber);" href="secondlife://Truth/128/118/24">
           <span class="slurl-card-icon">💇</span>
           <div>
@@ -769,6 +828,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--amber);background:var(--amber-d);border-color:rgba(255,179,0,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Truth/128/118/24')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--amber);" href="secondlife://Rapture/80/140/106">
           <span class="slurl-card-icon">💇</span>
           <div>
@@ -777,6 +839,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--amber);background:var(--amber-d);border-color:rgba(255,179,0,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Rapture/80/140/106')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--amber);" href="secondlife://Secrets/149/152/23">
           <span class="slurl-card-icon">💇</span>
           <div>
@@ -785,6 +850,9 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--amber);background:var(--amber-d);border-color:rgba(255,179,0,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Secrets/149/152/23')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
+        <div class="slurl-item">
         <a class="slurl-card" style="border-left-color:var(--amber);" href="secondlife://Razors%20Edge/73/139/1070">
           <span class="slurl-card-icon">💇</span>
           <div>
@@ -793,6 +861,8 @@
           </div>
           <span class="slurl-card-badge" style="color:var(--amber);background:var(--amber-d);border-color:rgba(255,179,0,0.3);" data-en="↗ Teleport" data-hi="↗ टेलीपोर्ट">↗ Teleport</span>
         </a>
+          <button type="button" class="slurl-copy" onclick="copySlurl(this,'secondlife://Razors%20Edge/73/139/1070')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
+        </div>
       </div>
     </div>
 
@@ -957,7 +1027,7 @@
       <p style="font-size:13.5px;color:var(--text-mid);line-height:1.6;margin-bottom:14px;" data-en="The Adult Hub is a welcoming, tasteful space created by Linden Lab for residents who are 18 or over and curious about the adult side of Second Life. It's not a venue full of strangers - think of it as a well-designed adult social area with beautiful landscaping where you can find your bearings at your own pace. The Hub includes private hotel rooms (available for 30 minutes with a partner or partners), saunas, a pool, a naturist beach, a main beach, and a club. You'll also find information boards, teleport portals to adult locations and entertainment across the grid, and the ThundrGO dating HUD. The Hub itself is calm and social - well moderated, with everyone clothed on the day of writing. When you arrive you'll be asked to agree to the region rules and confirm your maturity rating is set to Adult. Adult-themed furniture throughout the Hub includes built-in consent systems - you'll be asked to accept any interaction before it begins." data-hi="एडल्ट हब Linden Lab द्वारा 18 वर्ष या उससे अधिक उम्र के उन निवासियों के लिए बनाई गई एक स्वागतयोग्य, रुचिकर जगह है जो Second Life के वयस्क पक्ष के बारे में जिज्ञासु हैं। यह अजनबियों से भरी जगह नहीं है - इसे एक अच्छी तरह से डिज़ाइन किए गए वयस्क सामाजिक क्षेत्र के रूप में सोचें जहाँ आप अपनी गति से अपना रास्ता खोज सकते हैं। हब में निजी होटल के कमरे, सॉना, पूल, नेचुरिस्ट बीच, मुख्य बीच और एक क्लब शामिल हैं। यहाँ आपको सूचना बोर्ड, ग्रिड भर में वयस्क स्थानों के टेलीपोर्ट पोर्टल और ThundrGO डेटिंग HUD भी मिलेंगे।">The Adult Hub is a welcoming, tasteful space created by Linden Lab for residents who are 18 or over and curious about the adult side of Second Life. It's not a venue full of strangers - think of it as a well-designed adult social area with beautiful landscaping where you can find your bearings at your own pace. The Hub includes private hotel rooms (available for 30 minutes with a partner or partners), saunas, a pool, a naturist beach, a main beach, and a club. You'll also find information boards, teleport portals to adult locations and entertainment across the grid, and the ThundrGO dating HUD. The Hub itself is calm and social - well moderated, with everyone clothed on the day of writing. When you arrive you'll be asked to agree to the region rules and confirm your maturity rating is set to Adult. Adult-themed furniture throughout the Hub includes built-in consent systems - you'll be asked to accept any interaction before it begins.</p>
       <a href="secondlife://Adult%20Hub/128/128/25" style="display:inline-flex;align-items:center;gap:8px;background:rgba(233,30,140,0.12);border:1px solid rgba(233,30,140,0.35);border-radius:var(--radius-sm);padding:9px 18px;text-decoration:none;color:#E91E8C;font-size:13px;font-weight:600;transition:background 0.15s;" onmouseover="this.style.background='rgba(233,30,140,0.2)'" onmouseout="this.style.background='rgba(233,30,140,0.12)'" data-en="📍 By clicking this link I confirm I am 18 or over - Teleport to the Adult Hub" data-hi="📍 इस लिंक पर क्लिक करके मैं पुष्टि करता/करती हूँ कि मेरी आयु 18 वर्ष या उससे अधिक है - एडल्ट हब टेलीपोर्ट">
         📍 By clicking this link I confirm I am 18 or over - Teleport to the Adult Hub
-      </a>
+      </a> <button type="button" class="slurl-copy slurl-copy-inline" onclick="copySlurl(this,'secondlife://Adult%20Hub/128/128/25')" data-en="⧉ Copy" data-hi="⧉ कॉपी">⧉ Copy</button>
     </div>
 
     <div class="tip" style="background:rgba(233,30,140,0.07);border-color:rgba(233,30,140,0.2);margin-top:12px;" data-en="&lt;strong&gt;Important:&lt;/strong&gt; Sexual ageplay is &lt;strong&gt;strictly prohibited&lt;/strong&gt; with no exceptions, regardless of region or consent. This includes avatars that appear to be minors in a sexual context. Violations are taken very seriously by Linden Lab." data-hi="&lt;strong&gt;महत्वपूर्ण:&lt;/strong&gt; यौन एजप्ले &lt;strong&gt;सख्त रूप से निषिद्ध&lt;/strong&gt; है, बिना किसी अपवाद के, चाहे रीजन या सहमति कुछ भी हो। इसमें ऐसे अवतार शामिल हैं जो यौन संदर्भ में नाबालिग प्रतीत होते हैं। Linden Lab उल्लंघनों को बहुत गंभीरता से लेता है।"><strong style="color:#E91E8C;">Important:</strong> Sexual ageplay is <strong>strictly prohibited</strong> with no exceptions, regardless of region or consent. This includes avatars that appear to be minors in a sexual context. Violations are taken very seriously by Linden Lab.</div>
@@ -1034,5 +1104,20 @@
     });
     onScroll();
   })();
+  // Copy a teleport link (secondlife://) to paste into any viewer
+  function copySlurl(btn, url) {
+    function done() {
+      btn.textContent = (typeof currentLang !== 'undefined' && currentLang === 'hi') ? '✓ कॉपी हुआ' : '✓ Copied';
+      setTimeout(function() { btn.textContent = btn.getAttribute('data-' + ((typeof currentLang !== 'undefined' && currentLang === 'hi') ? 'hi' : 'en')); }, 1500);
+    }
+    function fallback() {
+      var t = document.createElement('textarea'); t.value = url; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  }
 </script>
 </body></html>
