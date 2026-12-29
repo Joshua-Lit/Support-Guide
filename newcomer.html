@@ -185,6 +185,20 @@
     font-size: 12.5px;
     color: var(--text-mid);
   }
+  /* ── TO TOP BUTTON ── */
+  .to-top {
+    position: fixed; bottom: 1.5rem; right: 1.5rem;
+    width: 44px; height: 44px;
+    background: var(--bg3); border: 1px solid var(--border2); border-radius: 10px;
+    color: var(--text); display: flex; align-items: center; justify-content: center;
+    cursor: pointer; opacity: 0; pointer-events: none; text-decoration: none; z-index: 100;
+    transition: opacity 0.2s, transform 0.15s, border-color 0.15s, color 0.15s;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+  }
+  .to-top.visible { opacity: 1; pointer-events: auto; }
+  .to-top:hover { border-color: var(--purple); color: var(--purple); transform: translateY(-2px); }
+  .to-top svg { width: 18px; height: 18px; }
+  @media (max-width:760px) { #cookie-notice:not(.hidden) ~ .to-top { bottom: 130px; } }
   #cookie-notice.hidden { display: none; }
   #cookie-notice p { flex: 1; line-height: 1.5; margin: 0; }
   #cookie-notice a { color: var(--text); text-decoration: underline; }
@@ -968,6 +982,10 @@
   <p data-en="This site does not use tracking cookies or advertising. Our hosting provider may set technical cookies for performance and security purposes." data-hi="यह साइट ट्रैकिंग कुकीज़ या विज्ञापन का उपयोग नहीं करती। हमारा होस्टिंग प्रदाता प्रदर्शन और सुरक्षा के लिए तकनीकी कुकीज़ सेट कर सकता है।">This site does not use tracking cookies or advertising. Our hosting provider may set technical cookies for performance and security purposes. <a href="https://lindenlab.com/legal/privacy-policy" target="_blank">More info</a></p>
   <button onclick="document.getElementById('cookie-notice').classList.add('hidden');localStorage.setItem('cookie-ok-v2','1')" data-en="Got it" data-hi="ठीक है">Got it</button>
 </div>
+<a href="#top" class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+</a>
+
 <script>
   if (localStorage.getItem('cookie-ok-v2')) document.getElementById('cookie-notice').classList.add('hidden');
 
@@ -1000,6 +1018,20 @@
   (function() {
     var saved = localStorage.getItem('nc-lang');
     if (saved && saved !== 'en') toggleLang();
+  })();
+  // To Top button: appears after 400px of scroll; smooth scroll unless reduced motion is set
+  (function() {
+    var btn = document.getElementById('toTop');
+    if (!btn) return;
+    function onScroll() { btn.classList.toggle('visible', window.scrollY > 400); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      var reduce = false;
+      try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (err) {}
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    });
+    onScroll();
   })();
 </script>
 </body></html>
