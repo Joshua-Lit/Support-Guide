@@ -987,7 +987,8 @@
 </a>
 
 <script>
-  if (localStorage.getItem('cookie-ok-v2')) document.getElementById('cookie-notice').classList.add('hidden');
+  // Show the cookie notice to visitors who haven't dismissed it yet
+  try { if (!localStorage.getItem('cookie-ok-v2')) document.getElementById('cookie-notice').classList.remove('hidden'); } catch (e) {}
 
   var currentLang = 'en';
 
