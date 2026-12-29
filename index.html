@@ -79,6 +79,7 @@
         <span class="nav-item" onclick="jumpTo('faq-gambling')"><span class="ni-dot"></span>Gambling &amp; Skill Gaming</span>
         <span class="nav-item" onclick="jumpTo('faq-voice')"><span class="ni-dot"></span>Voice &amp; Audio</span>
         <span class="nav-item" onclick="jumpTo('faq-invisible')"><span class="ni-dot"></span>Invisible Avatar</span>
+        <span class="nav-item" onclick="jumpTo('faq-simple-ui')"><span class="ni-dot"></span>Simple UI (bottom bar)</span>
         <span class="nav-item" onclick="jumpTo('faq-free-avatar')"><span class="ni-dot"></span>Free Good Avatar</span>
         <span class="nav-item" onclick="jumpTo('faq-overwhelmed')"><span class="ni-dot"></span>Confused / Overwhelmed</span>
         <span class="nav-item" onclick="jumpTo('faq-whatisit')"><span class="ni-dot"></span>Is SL a Game?</span>
@@ -218,8 +219,8 @@
     <h1>Resident Support Guide</h1>
     <p>Searchable reference for SL Mentors &#8212; FAQs, landmarks, scripts, and tips for helping new residents.</p>
     <div class="stat-row">
-      <div class="stat-chip" onclick="jumpTo('sec-mobile')" title="Go to Mobile" style="cursor:pointer;"><span class="sc-val">2</span><span class="sc-lbl">Mobile</span></div>
-      <div class="stat-chip" onclick="jumpTo('sec-faqs')" title="Go to FAQs" style="cursor:pointer;"><span class="sc-val">28</span><span class="sc-lbl">FAQs</span></div>
+      <div class="stat-chip" onclick="jumpTo('sec-mobile')" title="Go to Mobile" style="cursor:pointer;"><span class="sc-val">3</span><span class="sc-lbl">Mobile</span></div>
+      <div class="stat-chip" onclick="jumpTo('sec-faqs')" title="Go to FAQs" style="cursor:pointer;"><span class="sc-val">29</span><span class="sc-lbl">FAQs</span></div>
       <div class="stat-chip" onclick="jumpTo('sec-landmarks')" title="Go to Landmarks" style="cursor:pointer;"><span class="sc-val">11</span><span class="sc-lbl">Landmarks</span></div>
     </div>
 
@@ -751,6 +752,53 @@
       </div>
 
 
+      <div class="faq-item edge-mov" id="faq-simple-ui" data-search="simple ui mini ui miniui simple viewer bottom bar go buy avatar people nearby dm more advanced ui switch newcomer screen different no menus no inventory starter avatar store ctrl shift u">
+        <div class="faq-q" onclick="tog(this)">
+          <span class="faq-q-text">A newcomer's screen is just a bar along the bottom - what are they using?</span>
+          <span class="faq-tag t-mov">Viewer</span>
+          <span class="faq-tog">+</span>
+        </div>
+        <div class="faq-body">
+          <p>That's the official viewer's <strong>Simple UI</strong> (often called the Mini UI) - an experimental, stripped-back interface Linden Lab is testing with new residents. The top menus, side toolbar and floating windows are replaced by one bar along the bottom, and every panel opens on its own and closes with an X. Nothing has been removed - it's all still there in the Advanced UI. English only for now.</p>
+          <p style="margin-top:10px;"><strong>Not sure which they're on?</strong> Ask what they see along the bottom of their screen. If it's <em>Go, Buy, Avatar, People, Nearby, DM, More</em>, it's the Simple UI.</p>
+
+          <p style="margin-top:10px;"><strong>The bottom bar:</strong></p>
+          <div class="bullets">
+            <div class="bullet"><strong>Go</strong> - Destinations, Newcomer friendly spots, or <em>Paste link</em> to teleport with a SLURL</div>
+            <div class="bullet"><strong>Buy</strong> - the starter avatar store, L$ (packs or own amount) and Premium</div>
+            <div class="bullet"><strong>Avatar</strong> - six starter avatars, with <em>Choose outfit</em> to change clothes</div>
+            <div class="bullet"><strong>People</strong> - Nearby (with a head count) and Friends; hover a name for a mini profile and message box</div>
+            <div class="bullet"><strong>Nearby</strong> - local chat history; <strong>DM</strong> - private messages, with a yellow badge for unread</div>
+            <div class="bullet"><strong>More</strong> - Help, and the switch to the Advanced UI</div>
+            <div class="bullet"><strong>Bottom left / right</strong> - region name and volume sliders; microphone and the local chat box</div>
+          </div>
+
+          <p style="margin-top:10px;"><strong>Helping them on it:</strong></p>
+          <div class="bullets">
+            <div class="bullet">Use the button names they can see - "click Go, then Paste link", not "open the World menu".</div>
+            <div class="bullet">To bring them to you, send a SLURL and have them paste it via <em>Go &#8594; Paste link</em>.</div>
+            <div class="bullet">Lost a panel? It reopens from the same bottom-bar button.</div>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">// Hold off on the Advanced UI</div>
+            <p>Linden Lab asks mentors to keep newcomers on the Simple UI and solve what they can there first - only suggest switching when they need something it doesn't offer. The usual case is <strong>inventory</strong>: there isn't one, so anything they've collected (like <a class="xref-link" href="#" onclick="jumpTo('faq-free-avatar');return false;">Genesis</a> outfits) can't be worn until they switch.</p>
+            <p style="margin-top:6px;">&#8226; <strong>To Advanced:</strong> <em>More &#8594; Advanced UI &#8594; Switch</em> (a prompt reminds them how to get back).</p>
+            <p style="margin-top:6px;">&#8226; <strong>Back to Simple:</strong> <em>Me &#8594; Use simple UI</em> in the top menu, or <code>Ctrl+Shift+U</code>.</p>
+          </div>
+
+          <p style="margin-top:10px;"><strong>Quirks to know:</strong> <em>Buy &#8594; Visit the starter avatar store</em> takes accounts under 120 days old to the Avatar Hub (a newcomer-only copy of Genesis Avatar 1). Group tags may not show. It's experimental and changing as Linden Lab gathers feedback, so details here are as of December 2026.</p>
+
+          <div class="say-block">
+            <div class="say-label">// Click any line to copy it</div>
+            <div class="say-text" onclick="copyPara(this)">Everything is on the bar at the bottom of your screen. Click Go, then Paste link, paste the link I send you and click Go to join me.</div>
+            <div class="say-text" onclick="copyPara(this)">If you lose a window, just click the same button on the bottom bar to bring it back.</div>
+            <div class="say-text" onclick="copyPara(this)">To wear the things you've collected you'll need the full menus: click More, then Advanced UI, then Switch. You can come back any time with Me, then Use simple UI.</div>
+          </div>
+        </div>
+      </div>
+
+
       <div class="faq-item edge-app" id="faq-free-avatar" data-search="free avatar good look legacy body shape clothes genesis avatar hub venta lelutka otta otto evox head skin bundle 120 days mini ui milena mike firestorm social island new resident help area 90 days budget newcomer appearance">
         <div class="faq-q" onclick="tog(this)">
           <span class="faq-q-text">How can I have a good avatar for free?</span>
@@ -793,7 +841,7 @@
           <div class="tip-box">
             <div class="tip-label">// Mentor Note - Genesis</div>
             <p>Genesis is where the new <strong>Mini UI</strong> ("Visit the starter avatar store") and the Desktop Learning Center portal send newcomers, so expect to help people there. What trips them up:</p>
-            <p style="margin-top:6px;">&#8226; <strong>Mini UI users can't reach their inventory</strong> - get them onto the full interface via the <em>More</em> button before they try to wear anything. Not sure which they're on? Ask what they see along the bottom of their screen.</p>
+            <p style="margin-top:6px;">&#8226; <strong>Mini UI users can't reach their inventory</strong> - once they need to wear what they've collected, switch them to the full interface via <em>More &#8594; Advanced UI</em>. Not sure which they're on? Ask what they see along the bottom of their screen. See the <a class="xref-link" href="#" onclick="jumpTo('faq-simple-ui');return false;">Simple UI FAQ</a>.</p>
             <p style="margin-top:6px;">&#8226; <strong>Items arrive as a folder</strong>, not an unpacker - open it in Inventory and wear from there.</p>
             <p style="margin-top:6px;">&#8226; <strong>Not everything is free</strong> - the heads are free for everyone, outfit bundles need an account under 120 days old, and some items (hair especially) cost L$. Check the price before they click.</p>
             <p style="margin-top:6px;">&#8226; <strong>Some skins are uncensored.</strong> Genesis Avatar 1 is a General region - if a newcomer suddenly looks nude, help them add underwear.</p>
