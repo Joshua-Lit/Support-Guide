@@ -16,6 +16,8 @@
   transition: border-color 0.2s, transform 0.2s;
 }
 .nc-video-link:hover { border-color: var(--purple); transform: translateY(-3px); }
+.vid-grid2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+@media (max-width:640px) { .vid-grid2 { grid-template-columns:1fr; } }
 </style><link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,700&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
@@ -466,7 +468,7 @@
     <div id="avatar-videos" style="background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:24px 20px;margin-bottom:20px;">
       <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--purple);font-family:'DM Sans',sans-serif;font-weight:600;margin-bottom:10px;text-align:center;" data-en="🎬 Avatar video guides" data-hi="🎬 अवतार वीडियो गाइड">🎬 Avatar video guides</div>
       <div style="font-size:12.5px;color:var(--text-dim);text-align:center;line-height:1.6;margin-bottom:16px;" data-en="Step-by-step videos (in English). Most are from Second Life University by Boston Blaisdale - they&#x27;re a few years old, so menus and HUDs may look slightly different, but the steps still apply." data-hi="चरण-दर-चरण वीडियो (अंग्रेज़ी में)। ज़्यादातर Boston Blaisdale की Second Life University सीरीज़ से हैं - ये कुछ साल पुराने हैं, इसलिए मेनू और HUD थोड़े अलग दिख सकते हैं, लेकिन चरण अब भी काम करते हैं।">Step-by-step videos (in English). Most are from Second Life University by Boston Blaisdale - they&#x27;re a few years old, so menus and HUDs may look slightly different, but the steps still apply.</div>
-      <div style="display:flex;flex-direction:column;gap:8px;">
+      <div class="vid-grid2">
         <a href="https://youtu.be/QPMJEccNIec" target="_blank" rel="noopener" style="display:flex;align-items:flex-start;gap:12px;background:rgba(191,0,255,0.06);border:1px solid rgba(191,0,255,0.2);border-radius:8px;padding:10px 14px;text-decoration:none;color:var(--text);transition:background 0.15s;" onmouseover="this.style.background='rgba(191,0,255,0.12)'" onmouseout="this.style.background='rgba(191,0,255,0.06)'">
           <span style="flex:0 0 auto;color:var(--purple);font-size:15px;line-height:1.4;">▶</span>
           <span style="flex:1;min-width:0;">
